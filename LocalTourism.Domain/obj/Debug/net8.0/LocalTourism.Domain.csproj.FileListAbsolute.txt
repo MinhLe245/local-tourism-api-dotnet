@@ -1,0 +1,14 @@
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\bin\Debug\net8.0\Microsoft.Azure.Documents.ServiceInterop.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\bin\Debug\net8.0\Cosmos.CRTCompat.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\bin\Debug\net8.0\LocalTourism.Domain.deps.json
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\bin\Debug\net8.0\LocalTourism.Domain.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\bin\Debug\net8.0\LocalTourism.Domain.pdb
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\LocalTourism.Domain.csproj.AssemblyReference.cache
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\LocalTourism.Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\LocalTourism.Domain.AssemblyInfoInputs.cache
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\LocalTourism.Domain.AssemblyInfo.cs
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\LocalTourism.Domain.csproj.CoreCompileInputs.cache
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\LocalTourism.Domain.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\refint\LocalTourism.Domain.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\LocalTourism.Domain.pdb
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Domain\obj\Debug\net8.0\ref\LocalTourism.Domain.dll

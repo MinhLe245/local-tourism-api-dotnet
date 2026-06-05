@@ -1,0 +1,17 @@
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\bin\Debug\net8.0\Microsoft.Azure.Documents.ServiceInterop.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\bin\Debug\net8.0\Cosmos.CRTCompat.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\bin\Debug\net8.0\LocalTourism.Application.deps.json
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\bin\Debug\net8.0\LocalTourism.Application.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\bin\Debug\net8.0\LocalTourism.Application.pdb
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\bin\Debug\net8.0\LocalTourism.Domain.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\bin\Debug\net8.0\LocalTourism.Domain.pdb
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\LocalTourism.Application.csproj.AssemblyReference.cache
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\LocalTourism.Application.GeneratedMSBuildEditorConfig.editorconfig
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\LocalTourism.Application.AssemblyInfoInputs.cache
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\LocalTourism.Application.AssemblyInfo.cs
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\LocalTourism.Application.csproj.CoreCompileInputs.cache
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\LocalTou.33666C7D.Up2Date
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\LocalTourism.Application.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\refint\LocalTourism.Application.dll
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\LocalTourism.Application.pdb
+F:\KhoaLuanTotNghiep\local-tourism-api-dotnet\LocalTourism.Application\obj\Debug\net8.0\ref\LocalTourism.Application.dll

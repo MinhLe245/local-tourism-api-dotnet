@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../LocalTourism.Application/LocalTourism.Application.csproj" />
+  <Project Path="../LocalTourism.Domain/LocalTourism.Domain.csproj" />
+  <Project Path="../LocalTourism.Infrastructure/LocalTourism.Infrastructure.csproj" />
+  <Project Path="LocalTourism.Api.csproj" />
+</Solution>
